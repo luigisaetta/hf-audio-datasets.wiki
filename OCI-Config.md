@@ -17,6 +17,7 @@ If you're working in your laptop you need to have a key-pair correctly configure
 
 The code should work in both conditions:
 
+```
 #
 # This code try to get an instance of OCIFileSystem
 # first try using Resource Principal, otherwise use api keys
@@ -37,3 +38,4 @@ except:
     oci.config.validate_config(default_config)
 
     fs = OCIFileSystem(config="~/.oci/config", profile="DEFAULT")
+```
